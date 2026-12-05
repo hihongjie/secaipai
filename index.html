@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>色彩一派 · 人人都能看懂的色彩科学</title>
+  <meta name="description" content="我是杰哥，室内设计师、建筑结构设计师与色彩科普作者。一起从光、材料与视觉出发，用互动实验和科学证据重新理解色彩。">
+  <meta property="og:title" content="色彩一派 · 人人都能看懂的色彩科学">
+  <meta property="og:description" content="少一点配色口诀，多一点看见的理由。杰哥的现代色彩科学笔记与互动实验室。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hihongjie.github.io/secaipai/">
+  <link rel="canonical" href="https://hihongjie.github.io/secaipai/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./content.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到主要内容</a>
+  <header class="header">
+    <a class="brand" href="#" aria-label="色彩一派首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>色彩一派<small>COLOUR, EXPLAINED.</small></span></a>
+    <nav class="nav" aria-label="主导航"><a href="#start">从这里开始</a><a href="#notes">色彩笔记</a><a href="#lab">互动实验室</a><a href="#about">关于杰哥</a></nav>
+    <a class="header-link" href="#lab">动手，看见原理 <span>↗</span></a>
+    <button class="menu-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航" hidden><a href="#start">从这里开始</a><a href="#notes">色彩笔记</a><a href="#lab">互动实验室</a><a href="#about">关于杰哥</a></nav>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-cross">✳</span> 杰哥的现代色彩科学手记 <span class="issue">VOL. 01</span></p>
+        <h1 id="hero-title">你看见的色彩，<br>值得<span class="serif blue">重新认识。</span></h1>
+        <p class="hero-sub">人人都能看懂的色彩科学。</p>
+        <p class="hero-desc">从光、材料与视觉出发，把熟悉的颜色，变成值得追问的问题。少一点配色口诀，多一点看见的理由。</p>
+        <div class="hero-actions"><a class="button primary" href="#start">开启色彩探索 <span>↗</span></a><a class="text-link" href="#notes">翻阅色彩笔记 <span>→</span></a></div>
+        <div class="hero-tags"><span>给好奇的你</span><span>给设计师</span><span>给教育者</span></div>
+      </div>
+      <div class="hero-experiment">
+        <div class="figure-top"><span>OBSERVATION 001</span><span class="live-dot">可交互的视觉实验</span></div>
+        <div class="contrast-art" id="hero-art" aria-label="在深浅背景中的两个相同灰色色块"><div class="surround left"><span class="target"></span><span class="fig-label">A</span></div><div class="surround right"><span class="target"></span><span class="fig-label">B</span></div><div class="comparison-line" aria-hidden="true"></div></div>
+        <div class="experiment-caption"><div><h2>中间的两块色，一样吗？</h2><p id="hero-result" aria-live="polite">先相信你的眼睛，再验证你的判断。</p></div><button class="round-arrow" id="hero-reveal" aria-label="揭晓两个中央色块是否相同" aria-pressed="false">↗</button></div>
+        <div class="figure-foot"><span>背景改变了，色块没有。</span><span>色彩感知 / 同时对比</span></div>
+      </div>
+    </section>
+    <div class="manifesto-strip"><div class="wrap"><span>观察 <i>→</i> 提问 <i>→</i> 实验 <i>→</i> 理解</span><p>把色彩从「口诀」，带回「证据」。</p><span class="strip-end">STAY CURIOUS. <b>✳</b></span></div></div>
+    <section class="wrap start section" id="start" aria-labelledby="start-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / FIND YOUR WAY</p><h2 id="start-title">好奇，从哪里开始？</h2></div><p>不需要先学会术语。<br>选一个与你有关的问题就好。</p></div>
+      <div class="paths">
+        <button class="path" data-article="perception"><span class="path-top"><span>01</span><span class="path-icon" aria-hidden="true">◎</span></span><h3>我想重新理解色彩</h3><p>色彩在物体里，还是在眼睛里？<br>从一次简单的观察开始。</p><span class="path-bottom">大众 · 色彩入门 <span>↗</span></span></button>
+        <button class="path" data-article="lightness"><span class="path-top"><span>02</span><span class="path-icon squares" aria-hidden="true">▧</span></span><h3>我想把科学用在设计里</h3><p>为什么配色挺好看，空间却不对？<br>先检查明度、材料与光。</p><span class="path-bottom">设计师 · 设计应用 <span>↗</span></span></button>
+        <button class="path" data-article="primaries"><span class="path-top"><span>03</span><span class="path-icon" aria-hidden="true">✳</span></span><h3>我想给孩子讲明白</h3><p>三原色，真的只有一组吗？<br>把死记硬背，换成动手验证。</p><span class="path-bottom">教育者 · 科学启蒙 <span>↗</span></span></button>
+      </div>
+    </section>
+    <section class="wrap notes section" id="notes" aria-labelledby="notes-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / FIELD NOTES</p><h2 id="notes-title">用证据，拆开色彩的日常。</h2></div><span class="section-note">观察生活，也核对原理。</span></div>
+      <div class="notes-controls"><div class="filters" role="group" aria-label="按主题筛选笔记"><button class="filter active" data-filter="all" aria-pressed="true">全部笔记 <span>06</span></button><button class="filter" data-filter="基础认知" aria-pressed="false">基础认知</button><button class="filter" data-filter="视觉感知" aria-pressed="false">视觉感知</button><button class="filter" data-filter="设计应用" aria-pressed="false">设计应用</button><button class="filter" data-filter="saved" aria-pressed="false">我的收藏</button></div><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="note-search" placeholder="搜索一个色彩问题" aria-label="搜索色彩笔记"></label></div>
+      <p id="results-info" class="sr-only" aria-live="polite"></p>
+      <div id="notes-grid" class="notes-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><span>◎</span><h3 id="empty-title">还没有找到这条笔记</h3><p id="empty-desc">试试「三原色」「光源」或「明度」。</p><button class="text-link" id="clear-filters">查看全部笔记 →</button></div>
+      <noscript><p>请启用 JavaScript，阅读主题笔记并体验互动实验。你仍可阅读下方的介绍和方法论。</p></noscript>
+    </section>
+    <section class="lab-section" id="lab" aria-labelledby="lab-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">03 / THE COLOUR LAB</p><h2 id="lab-title">别急着相信，<span class="serif">亲手试一试。</span></h2></div><p>每次只改变一个条件，<br>看看感知如何回应。</p></div>
+      <div class="lab-shell"><div class="lab-tabs" role="tablist" aria-label="选择色彩实验"><button role="tab" aria-selected="true" aria-controls="panel-rgb" id="tab-rgb" data-tab="rgb">01 <span>RGB 混光</span><span class="tab-arrow">↗</span></button><button role="tab" aria-selected="false" aria-controls="panel-contrast" id="tab-contrast" tabindex="-1" data-tab="contrast">02 <span>同时对比</span><span class="tab-arrow">↗</span></button><button role="tab" aria-selected="false" aria-controls="panel-lightness" id="tab-lightness" tabindex="-1" data-tab="lightness">03 <span>明度结构</span><span class="tab-arrow">↗</span></button></div>
+        <div class="lab-panel rgb-panel" id="panel-rgb" role="tabpanel" aria-labelledby="tab-rgb">
+          <div class="rgb-stage"><span class="stage-label">LINEAR-LIGHT MIXING</span><canvas class="rgb-discs" id="rgb-canvas" width="660" height="540" role="img" aria-label="红绿蓝三束光叠加示意，当前交叠区域为白色">红、绿、蓝三个光斑的线性光叠加示意。</canvas><div class="mix-output"><span id="mix-swatch"></span><span>叠加结果 <b id="mix-hex">#FFFFFF</b></span></div></div>
+          <div class="lab-controls"><p class="eyebrow">光的相加，从这里发生</p><h3>三束光，能混出什么？</h3><p>拖动滑块，改变三种基色光的相对强度。交叠区域展示加色混合的结果。</p><div class="sliders"><label class="slider-label"><span><i class="r-dot"></i>红光 R</span><output id="out-r" for="range-r">100%</output><input type="range" id="range-r" min="0" max="100" value="100" style="--range-accent:#dc4b48" aria-label="红光的线性强度"></label><label class="slider-label"><span><i class="g-dot"></i>绿光 G</span><output id="out-g" for="range-g">100%</output><input type="range" id="range-g" min="0" max="100" value="100" style="--range-accent:#3d9a62" aria-label="绿光的线性强度"></label><label class="slider-label"><span><i class="b-dot"></i>蓝光 B</span><output id="out-b" for="range-b">100%</output><input type="range" id="range-b" min="0" max="100" value="100" style="--range-accent:#475ee0" aria-label="蓝光的线性强度"></label></div><div class="lab-footer"><button class="text-link" id="reset-rgb">重置实验 ↺</button><button class="text-link blue" data-article="primaries">为什么是 RGB？ ↗</button></div><p class="fine-print">滑块表示线性光强，再经 sRGB 编码显示；图形为屏幕加色示意，不模拟颜料混合。</p></div>
+        </div>
+        <div class="lab-panel contrast-panel" id="panel-contrast" role="tabpanel" aria-labelledby="tab-contrast" hidden><div class="lab-contrast-stage"><div class="contrast-art" id="lab-contrast-art"><div class="surround left"><span class="target"></span><span class="fig-label">A</span></div><div class="surround right"><span class="target"></span><span class="fig-label">B</span></div><div class="comparison-line"></div></div><p>两个中央色块始终使用同一个 sRGB 值。</p></div><div class="lab-controls"><p class="eyebrow">当背景参与了观看</p><h3>相同的数值，不同的感受。</h3><p>试着改变中央色块，再把两侧背景统一。对比的是观看条件，不是显示器上的两个色号。</p><label class="color-control">中央色块<input type="color" id="contrast-color" value="#969696"><output id="contrast-value">#969696</output></label><button class="button primary" id="contrast-toggle" aria-pressed="false">统一背景，核对色块</button><p class="lab-insight" id="contrast-insight" aria-live="polite">观察两侧中央色块，你觉得哪一块更亮？个体感受与观看环境可能影响效果。</p><button class="text-link blue" data-article="context">阅读：色彩为什么离不开背景？ ↗</button></div></div>
+        <div class="lab-panel lightness-panel" id="panel-lightness" role="tabpanel" aria-labelledby="tab-lightness" hidden><div class="palette-stage"><span class="eyebrow">PALETTE / LIGHTNESS</span><div class="palette" id="palette-display"></div><div class="palette-caption"><span>调整下方色块，检查明度层次。</span><span>D65 / sRGB</span></div><div class="palette-editors" id="palette-editors"></div><label class="switch-label"><input type="checkbox" id="grayscale-toggle"><span class="switch"></span>查看等明度灰阶</label></div><div class="lab-controls"><p class="eyebrow">设计应用 · 明度先行</p><h3>拿走色相，结构还在吗？</h3><p>点击色块更换配色，观察它们的 CIELAB 明度 L*。开启灰阶后，每块色彩保留相同的相对亮度 Y。</p><p class="lab-insight">大面积背景、次要界面与视觉焦点之间，是否有清晰的层次？明度差是线索，面积、材质和光照同样重要。</p><div class="lab-footer"><button class="text-link" id="reset-palette">恢复初始配色 ↺</button><button class="text-link blue" data-article="lightness">去设计笔记 ↗</button></div><p class="fine-print">L* 以 sRGB / D65 参考白计算。这里分析的是屏幕色样，不是实际空间的材质或照明测量。</p></div></div>
+      </div>
+      <p class="lab-note"><span>↳</span> 屏幕是探索原理的起点。真实材料的判断，还需要回到真实的光环境。</p>
+    </div></section>
+    <section class="wrap principles section" aria-labelledby="principles-title"><div class="principles-intro"><p class="eyebrow">04 / A WAY OF THINKING</p><h2 id="principles-title">有立场，<br><span class="serif">也有证据边界。</span></h2><p>色彩一派的五条方法论。<br>也是每篇笔记的出发点。</p><span class="big-asterisk" aria-hidden="true">✳</span></div><div class="principle-list"><details open><summary><span>01</span>色彩，是感知的结果。<i>+</i></summary><p>理解色彩，要同时考虑光的光谱、物质的作用与视觉系统。一个色号，并不包含完整的观看经验。</p></details><details><summary><span>02</span>偏好，不等于普遍规律。<i>+</i></summary><p>可以喜欢某一种颜色，但不能因此推导出所有人的情绪、性格或价值判断。经验需要放回具体的人与情境中。</p></details><details><summary><span>03</span>色彩有影响，也有边界。<i>+</i></summary><p>色彩能参与信息组织与空间体验，但不能独自解决功能、尺度、照明或社会问题。设计判断需要考虑整个系统。</p></details><details><summary><span>04</span>科学，要说清成立的条件。<i>+</i></summary><p>讨论实验结果时，问清楚光源、背景、观察者、方法与适用范围；也区分测量结果、个人感受和设计解释。</p></details><details><summary><span>05</span>好设计，应当能被理解和检验。<i>+</i></summary><p>用观察、对照实验与可追溯的依据解释选择。设计可以富有诗意，也可以把判断理由说清楚。</p></details></div></section>
+    <section class="about-section" id="about" aria-labelledby="about-title"><div class="wrap about-inner"><div class="about-identity"><span class="about-symbol" aria-hidden="true">J<span>↗</span></span><p class="eyebrow">THE PERSON BEHIND THE NOTES</p><h2 id="about-title">你好，我是杰哥。</h2><p>室内设计师 / 建筑结构设计师 / 色彩科普作者</p></div><div class="about-copy"><h3>在设计与科学之间，<br>把色彩讲得更明白一点。</h3><p>我关心空间里的色彩，也关心我们如何看见它。在「色彩一派」，我希望把现代色彩科学带给设计师、教育者和每一个好奇的人。</p><p>从三原色、色恒常到同色异谱，从一个小实验到一次设计判断：让知识可以被理解，让经验可以被追问。</p><div class="about-channel"><span>继续交流</span><strong>微信公众号 · 色彩一派</strong><button class="text-link" id="copy-wechat">复制名称 ↗</button></div></div></div></section>
+  </main>
+  <footer class="footer wrap"><a class="footer-brand" href="#">色彩一派 <span>COLOUR, EXPLAINED.</span></a><p>人人都能看懂的色彩科学。</p><a href="#main" class="back-top">回到顶部 ↑</a><div class="footer-bottom"><span>© 2026 色彩一派 · 杰哥</span><span>保持好奇，保持求证。</span><button class="plain-button" id="open-sources">参考资料与使用说明 ↗</button></div></footer>
+  <dialog class="article-dialog" id="article-dialog" aria-labelledby="article-title"><div class="dialog-top"><a href="#notes" class="dialog-brand" id="dialog-home">色彩一派 <span>/ FIELD NOTES</span></a><button class="close-button" id="close-article" aria-label="关闭笔记">✕</button></div><div class="reading-progress" id="reading-progress"></div><article class="article-body" id="article-body"></article><div class="dialog-bottom"><button class="text-link" id="save-note">☆ 收藏笔记</button><button class="text-link" id="copy-note">复制笔记链接 ↗</button><button class="text-link" id="next-note">下一篇 →</button></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
